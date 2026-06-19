@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Global base styles */
+@layer base {
+  body {
+    @apply bg-cream font-sans text-gray-800 antialiased;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+/* Reusable component classes */
+@layer components {
+  /* Primary button — zeytin yeşili */
+  .btn-primary {
+    @apply bg-olive text-white font-medium px-5 py-2.5 rounded-lg
+           transition-colors duration-200 hover:bg-olive-dark
+           focus:outline-none focus:ring-2 focus:ring-olive focus:ring-offset-2
+           disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  /* Danger button — silme */
+  .btn-danger {
+    @apply bg-red-50 text-red-600 font-medium px-4 py-2 rounded-lg
+           transition-colors duration-200 hover:bg-red-100
+           focus:outline-none focus:ring-2 focus:ring-red-400 focus:ring-offset-2;
+  }
+
+  /* Secondary / Edit button — terracotta tonu */
+  .btn-secondary {
+    @apply bg-terracotta/10 text-terracotta font-medium px-4 py-2 rounded-lg
+           transition-colors duration-200 hover:bg-terracotta/20
+           focus:outline-none focus:ring-2 focus:ring-terracotta focus:ring-offset-2;
+  }
+
+  /* Input alanı */
+  .form-input {
+    @apply w-full border border-gray-200 rounded-lg px-3.5 py-2.5
+           bg-white text-gray-800 placeholder-gray-400
+           focus:outline-none focus:ring-2 focus:ring-olive/40 focus:border-olive
+           transition-all duration-200;
+  }
+
+  /* Kart */
+  .card {
+    @apply bg-white rounded-2xl shadow-sm border border-gray-100 p-5;
+  }
+}
